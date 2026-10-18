@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibrise: A Private App to Quit Porn Addiction</title>
+<meta name="description" content="Vibrise is a private, shame-free app for quitting porn: help in the hard moment, a short plan for every day, and your recovery kept on your phone. Coming to iPhone and Android.">
+<link rel="canonical" href="https://vibrise.app/">
+<meta name="theme-color" content="#0B0B0E">
+<link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vibrise">
+<meta property="og:url" content="https://vibrise.app/">
+<meta property="og:title" content="Vibrise: quit porn and become yourself again">
+<meta property="og:description" content="A private, shame-free app for quitting porn. Coming to iPhone and Android.">
+<meta property="og:image" content="https://vibrise.app/assets/img/preview-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vibrise, written on a night sky of stars, with the words Become yourself again.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://vibrise.app/#organization","name":"Vibrise","url":"https://vibrise.app/","logo":"https://vibrise.app/assets/img/logo-512.png","email":"support@vibrise.app"},
+{"@type":"WebSite","@id":"https://vibrise.app/#website","name":"Vibrise","url":"https://vibrise.app/","publisher":{"@id":"https://vibrise.app/#organization"}}
+]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas class="sky" id="sky" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand wordmark" href="./" aria-label="Vibrise home">Vibrise</a>
+  </div>
+</header>
+
+<main id="main" class="home">
+  <div class="wrap">
+    <h1><span class="l1">Quit porn</span> <span class="l2">and become <em>yourself</em> again.</span></h1>
+    <p class="lead">Vibrise is a private, shame-free app for quitting porn. It helps in the hard moment, gives you a short plan for every day, and keeps your recovery on your phone.</p>
+    <p class="pill">Coming to iPhone and Android</p>
+    <p class="contact">Questions? Write to us at <a href="mailto:support@vibrise.app">support@vibrise.app</a></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Vibrise is run by Yusuf Efe Temiztürk, Istanbul, Türkiye.</p>
+    <p class="links"><a href="legal/privacy/">Privacy Policy</a><a href="mailto:support@vibrise.app">support@vibrise.app</a></p>
+  </div>
+</footer>
+<script>
+  if (location.protocol === 'file:') document.querySelectorAll('a[href$="/"]').forEach(function (a) { a.setAttribute('href', a.getAttribute('href') + 'index.html'); });
+</script>
+<script src="assets/star-sky.js"></script>
+<script>
+  (function () {
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var sky = StarSky.mount(document.getElementById('sky'), { seed: 7777, time: still ? 0 : null });
+    sky.setColours('#006FFE', '#0036FF', '#0B0B0E', '#E6EAFF');
+  })();
+</script>
+</body>
+</html>
